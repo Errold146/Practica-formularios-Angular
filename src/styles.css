@@ -1,1 +1,13 @@
 /* You can add global styles to this file, and also import other style files */
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.custom-hover:hover {
+    background-color: #f0f8ff;
+    cursor: pointer;
+    transform: scale(1.02);
+    transition: all 0.2s ease-in-out;
+    color: #000;
+}
+

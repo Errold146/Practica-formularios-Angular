@@ -1,0 +1,60 @@
+<div class="row justify-content-center my-4">
+    <div class="col-md-10 col-lg-8">
+        <div class="card shadow-sm border-0 shadow-lg">
+            <div class="card-header bg-dark text-white text-center fw-bold">
+                Estado del Formulario
+            </div>
+            <div class="card-body bg-light">
+                <div class="row">
+                    <!-- Columna izquierda: estado general -->
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Valid</label>
+                            <pre class="bg-white border rounded p-2 text-success">{{ myForm.valid | json }}</pre>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Pristine</label>
+                            <pre class="bg-white border rounded p-2 text-primary">{{ myForm.pristine | json }}</pre>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Touched</label>
+                            <pre class="bg-white border rounded p-2 text-warning">{{ myForm.touched | json }}</pre>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Value</label>
+                            <pre class="bg-white border rounded p-2 text-info">{{ myForm.value | json }}</pre>
+                        </div>
+                    </div>
+
+                    <!-- Columna derecha: campos específicos -->
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Producto</label>
+                            <pre class="bg-white border rounded p-2 text-secondary">{{ myForm.controls['name'].value | json }}</pre>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Errores Name</label>
+                            <pre class="bg-white border rounded p-2 text-danger">{{ myForm.controls['name'].errors | json }}</pre>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Precio</label>
+                            <pre class="bg-white border rounded p-2 text-info">{{ myForm.controls['price'].value | json }}</pre>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Errores Precio</label>
+                            <pre class="bg-white border rounded p-2 text-danger">{{ myForm.controls['price'].errors | json }}</pre>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Inventario</label>
+                            <pre class="bg-white border rounded p-2 text-secondary">{{ myForm.controls['inStorage'].value | json }}</pre>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Errores Inventario</label>
+                            <pre class="bg-white border rounded p-2 text-danger">{{ myForm.controls['inStorage'].errors | json }}</pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
